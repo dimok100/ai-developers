@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Developer Agent – ИИ-сотрудник для вашей команды</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-50 antialiased">
+  <!-- Навигация -->
+  <header class="border-b border-slate-800/70 bg-slate-950/80 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <div class="flex items-center gap-2">
+        <div class="h-8 w-8 rounded-xl bg-gradient-to-br from-indigo-500 via-sky-500 to-emerald-400 flex items-center justify-center text-xs font-bold">
+          AI
+        </div>
+        <span class="font-semibold tracking-tight text-slate-50">AI Dev Agent</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#how" class="hover:text-white transition-colors">Как работает</a>
+        <a href="#features" class="hover:text-white transition-colors">Возможности</a>
+        <a href="#security" class="hover:text-white transition-colors">Безопасность</a>
+        <a href="#pricing" class="hover:text-white transition-colors">Тарифы</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button class="hidden sm:inline-flex px-3 py-1.5 text-sm rounded-full border border-slate-700 text-slate-200 hover:bg-slate-800 transition">
+          Войти
+        </button>
+        <a href="#cta" class="inline-flex px-4 py-2 text-sm font-medium rounded-full bg-indigo-500 hover:bg-indigo-400 text-white shadow-lg shadow-indigo-500/30 transition">
+          Попробовать бесплатно
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.18),_transparent_60%),radial-gradient(circle_at_bottom,_rgba(129,140,248,0.22),_transparent_55%)] pointer-events-none"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 relative">
+        <div class="grid lg:grid-cols-[1.2fr,1fr] gap-10 items-center">
+          <!-- Левый блок -->
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-slate-700/80 bg-slate-900/70 text-xs text-slate-300 mb-4">
+              <span class="inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+              AI-сотрудник для вашей команды разработки
+            </div>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-slate-50">
+              Ваш первый&nbsp;<span class="text-indigo-400">ИИ-разработчик</span>,
+              который работает как человек — только быстрее и дешевле
+            </h1>
+            <p class="mt-4 text-base sm:text-lg text-slate-300 max-w-xl">
+              AI Dev Agent берёт задачи из баг-трекера, правит код в Git, создаёт Merge Request и реагирует на ревью.
+              Работает только в dev-окружении, не трогает прод и не ломает ваши процессы.
+            </p>
+
+            <div class="mt-6 flex flex-wrap items-center gap-4">
+              <a href="#cta" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-indigo-500 hover:bg-indigo-400 text-sm font-medium text-white shadow-lg shadow-indigo-500/40 transition">
+                Запустить агента в своём репозитории
+              </a>
+              <button class="inline-flex items-center text-sm text-slate-300 hover:text-white transition">
+                Смотреть демо
+                <span class="ml-2 text-xs border border-slate-600 rounded-full px-2 py-0.5">скоро</span>
+              </button>
+            </div>
+
+            <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-4 text-sm text-slate-300">
+              <div>
+                <div class="text-lg font-semibold text-slate-50">24/7</div>
+                <div class="text-xs text-slate-400">агент всегда в деле</div>
+              </div>
+              <div>
+                <div class="text-lg font-semibold text-slate-50">MR-only</div>
+                <div class="text-xs text-slate-400">только Merge Request, без прямых деплоев</div>
+              </div>
+              <div>
+                <div class="text-lg font-semibold text-slate-50">Dev-контур</div>
+                <div class="text-xs text-slate-400">никогда не заходит в прод</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Правый блок: карточка “как выглядит агент в флоу” -->
+          <div class="lg:pl-4">
+            <div class="rounded-2xl border border-slate-800 bg-slate-900/70 shadow-xl shadow-slate-900/80 overflow-hidden">
+              <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <div class="h-8 w-8 rounded-xl bg-slate-800 flex items-center justify-center text-xs text-indigo-300">
+                    DEV
+                  </div>
+                  <div>
+                    <div class="text-sm font-medium text-slate-100">AI PHP/Yii2 Middle</div>
+                    <div class="text-xs text-slate-400">подключён к GitLab и YouTrack</div>
+                  </div>
+                </div>
+                <span class="inline-flex items-center gap-1 text-xs px-2 py-1 rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/40">
+                  <span class="h-1.5 w-1.5 rounded-full bg-emerald-300"></span>
+                  Online
+                </span>
+              </div>
+              <div class="p-4 space-y-3 text-xs sm:text-sm text-slate-200">
+                <div class="flex items-start gap-3">
+                  <span class="mt-1 h-1.5 w-1.5 rounded-full bg-slate-500"></span>
+                  <div>
+                    <div class="font-medium text-slate-100">Задача из YouTrack</div>
+                    <p class="text-slate-300">
+                      <span class="font-mono text-xs text-slate-400">BUG-142</span> — «Ошибка создания проекта:
+                      при ключевике <span class="font-mono text-xs bg-slate-800/80 px-1 rounded">teste100500</span> данные не сохраняются».
+                    </p>
+                    <div class="mt-1 flex gap-2 text-[11px] text-slate-400">
+                      <span class="px-1.5 py-0.5 rounded-full bg-slate-800/80 border border-slate-700/80">type: Bug</span>
+                      <span class="px-1.5 py-0.5 rounded-full bg-slate-800/80 border border-emerald-500/50 text-emerald-300">tag: ai-ok</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span class="mt-1 h-1.5 w-1.5 rounded-full bg-sky-400"></span>
+                  <div>
+                    <div class="font-medium text-slate-100">Действия агента</div>
+                    <ul class="mt-1 space-y-1 text-slate-300">
+                      <li>• анализирует задачу и код (контроллер, модель, валидацию);</li>
+                      <li>• воспроизводит баг в dev-окружении;</li>
+                      <li>• правит код, запускает тесты (если есть);</li>
+                      <li>• создаёт ветку и Merge Request в GitLab.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span class="mt-1 h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                  <div>
+                    <div class="font-medium text-slate-100">Результат</div>
+                    <p class="text-slate-300">
+                      Создан MR <span class="font-mono text-xs text-indigo-300">feature/BUG-142-fix-project-keyword</span> с описанием изменений.
+                      Ваш разработчик делает review и решает, когда мёржить.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="px-4 py-3 border-t border-slate-800 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Все действия логируются и видны в истории агента.</span>
+                <span class="hidden sm:inline text-slate-500">Работает только с dev-репозиторием</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Кому подходит -->
+    <section id="features" class="border-t border-slate-800 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-slate-50 tracking-tight">
+          Для каких команд это создано
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-2xl">
+          Агент не ломает ваши процессы — он просто становится ещё одним разработчиком в команде,
+          который берёт на себя рутину.
+        </p>
+
+        <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <div class="text-xs font-medium text-emerald-300 mb-1">Малые продуктовые команды</div>
+            <h3 class="text-base font-semibold text-slate-50 mb-2">2–10 человек, один или несколько проектов</h3>
+            <p class="text-sm text-slate-300">
+              Агент забирает баги и мелкие задачи из бэклога, чтобы команда фокусировалась на ключевых фичах.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <div class="text-xs font-medium text-indigo-300 mb-1">Стартапы</div>
+            <h3 class="text-base font-semibold text-slate-50 mb-2">Быстрый рост без лишнего найма</h3>
+            <p class="text-sm text-slate-300">
+              Вместо ещё одного джуна вы подключаете ИИ-разработчика, который работает 24/7 и не требует онбординга.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <div class="text-xs font-medium text-sky-300 mb-1">Аутсорс / аутстафф</div>
+            <h3 class="text-base font-semibold text-slate-50 mb-2">Усиление команд без роста штата</h3>
+            <p class="text-sm text-slate-300">
+              Используйте агентов как “виртуальных миддлов”, которые закрывают однотипные задачи по нескольким проектам.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <div class="text-xs font-medium text-amber-300 mb-1">Без QA / DevOps</div>
+            <h3 class="text-base font-semibold text-slate-50 mb-2">Команды без выделенных ролей</h3>
+            <p class="text-sm text-slate-300">
+              Специализированные агенты помогают писать тесты и настраивать пайплайны, чтобы разработчики не отвлекались.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <div class="text-xs font-medium text-fuchsia-300 mb-1">Малый бизнес</div>
+            <h3 class="text-base font-semibold text-slate-50 mb-2">Есть сайт, но нет разработчика</h3>
+            <p class="text-sm text-slate-300">
+              Агент может править backend и frontend, добавлять формы, интеграции и улучшать сайт.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <div class="text-xs font-medium text-slate-300 mb-1">Команды с легаси и малым покрытием тестами</div>
+            <h3 class="text-base font-semibold text-slate-50 mb-2">Живой прод, мало тестов</h3>
+            <p class="text-sm text-slate-300">
+              Агент сначала помогает писать тесты и улучшать дев-контур, а потом начинает брать на себя фичи и баги.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как работает -->
+    <section id="how" class="border-t border-slate-800 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-slate-50 tracking-tight">
+          Как агент встраивается в ваш процесс
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-2xl">
+          Никакого “магического нового процесса”. Агент просто становится ещё одним участником вашего обычного
+          цикла: таск-трекер → Git → MR → ревью → деплой.
+        </p>
+
+        <div class="mt-8 grid lg:grid-cols-[1.1fr,1fr] gap-8">
+          <ol class="space-y-4 text-sm text-slate-200">
+            <li class="flex gap-3">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-xs">1</span>
+              <div>
+                <h3 class="font-semibold text-slate-50">Подключение Git и баг-трекера</h3>
+                <p class="text-slate-300 mt-1">
+                  Подключаете GitLab/GitHub и, при желании, YouTrack/Jira/Linear.
+                  Агент получает доступ только к выбранным проектам и только для создания веток и MR.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-3">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-xs">2</span>
+              <div>
+                <h3 class="font-semibold text-slate-50">Создание агента под стек и уровень</h3>
+                <p class="text-slate-300 mt-1">
+                  Выбираете профиль: например, <span class="font-mono text-xs bg-slate-800 px-1 rounded">PHP/Yii2 Middle</span>.
+                  Он будет писать код в стиле команды, следуя PSR-12 и текущей архитектуре.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-3">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-xs">3</span>
+              <div>
+                <h3 class="font-semibold text-slate-50">Агент берёт задачи по типам и тегам</h3>
+                <p class="text-slate-300 mt-1">
+                  Вы помечаете задачи тегами (<span class="font-mono text-xs bg-slate-800 px-1 rounded">ai-ok</span>,
+                  <span class="font-mono text-xs bg-slate-800 px-1 rounded">ai-low-risk</span>,
+                  <span class="font-mono text-xs bg-slate-800 px-1 rounded">frontend-only</span> и т.д.).
+                  Агент автоматически подбирает задачи, которые ему разрешено выполнять.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-3">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-xs">4</span>
+              <div>
+                <h3 class="font-semibold text-slate-50">Изменения только через Merge Request</h3>
+                <p class="text-slate-300 mt-1">
+                  Агент клонирует dev-репозиторий, анализирует код, вносит изменения, запускает тесты и создаёт MR
+                  с описанием. Он никогда не пушит напрямую в <span class="font-mono text-xs bg-slate-800 px-1 rounded">master/main</span>.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-3">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-slate-800 text-xs">5</span>
+              <div>
+                <h3 class="font-semibold text-slate-50">Вы контролируете ревью и деплой</h3>
+                <p class="text-slate-300 mt-1">
+                  Разработчики просматривают MR и решают, что мёржить. Агент может отвечать на комментарии и
+                  дорабатывать код до тех пор, пока вы не будете довольны.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 text-sm text-slate-200 space-y-3">
+            <h3 class="text-base font-semibold text-slate-50 mb-1">Пример сценария для маленькой команды</h3>
+            <p class="text-slate-300">
+              Вы пишете в YouTrack: «ошибка создания проекта: при вводе ключевика teste100500 не сохраняются данные»
+              и ставите тег <span class="font-mono text-xs bg-slate-800 px-1 rounded">ai-ok</span>.
+            </p>
+            <ul class="list-disc list-inside space-y-1 text-slate-300">
+              <li>агент сам нормализует задачу и ищет связанный код (контроллер, модель, валидация);</li>
+              <li>пытается воспроизвести баг в dev-окружении;</li>
+              <li>анализирует логи Yii и поведение валидации;</li>
+              <li>правит код, добавляет минимальный тест;</li>
+              <li>создаёт MR с понятным описанием.</li>
+            </ul>
+            <p class="text-slate-400 text-xs">
+              Если данных недостаточно, агент оставит комментарий в задаче с конкретными вопросами — как живой middle-разработчик.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Безопасность -->
+    <section id="security" class="border-t border-slate-800 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-slate-50 tracking-tight">
+          Безопасность и доверие по умолчанию
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-2xl">
+          Мы строим сервис так, как будто завтра к нам придёт самый параноидальный CTO.
+          Всё, что делает агент, ограничено, прозрачно и логируется.
+        </p>
+
+        <div class="mt-8 grid gap-6 lg:grid-cols-3 text-sm">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-slate-50 mb-2">Только dev/staging</h3>
+            <p class="text-slate-300">
+              Агент работает только с dev-репозиториями и dev-базой.
+              Никаких доступов к прод-данным и прод-секретам.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-slate-50 mb-2">Минимальные права в Git</h3>
+            <p class="text-slate-300">
+              Отдельный бот-пользователь GitLab/GitHub: только создание веток и MR. Никаких push в master/main,
+              никаких прав на изменение настроек репозитория.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-slate-50 mb-2">Контроль того, что попадает в LLM</h3>
+            <p class="text-slate-300">
+              В модель отправляются только релевантные фрагменты кода. Конфиги, .env, секреты и чувствительные данные
+              отфильтровываются и маскируются.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-slate-50 mb-2">Bring Your Own LLM</h3>
+            <p class="text-slate-300">
+              Можете подключить свой ключ OpenAI/Azure/Anthropic. Тогда промпты и фрагменты кода отправляются
+              напрямую в ваш аккаунт, а не через наш.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-slate-50 mb-2">On-prem runner (для Enterprise)</h3>
+            <p class="text-slate-300">
+              При необходимости агент запускается внутри вашей инфраструктуры. Мы видим только статусы задач и MR,
+              но не ваш код.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-slate-50 mb-2">Полный аудит действий</h3>
+            <p class="text-slate-300">
+              Для каждого запуска агента сохраняется журнал: какие файлы он менял, какие команды запускал, какие MR создавал.
+              Всё прозрачно и воспроизводимо.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Тарифы -->
+    <section id="pricing" class="border-t border-slate-800 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-slate-50 tracking-tight">
+          Простые тарифы без сюрпризов
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-2xl">
+          Начните с бесплатного тарифа на одном проекте. Когда почувствуете ценность, масштабируйте использование
+          до всей команды.
+        </p>
+
+        <div class="mt-8 grid gap-6 md:grid-cols-3">
+          <!-- Free -->
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 flex flex-col">
+            <div class="text-xs font-medium text-slate-400 mb-1">Старт</div>
+            <h3 class="text-lg font-semibold text-slate-50 mb-2">Free</h3>
+            <div class="text-2xl font-semibold text-slate-50 mb-4">0 ₽</div>
+            <ul class="space-y-1.5 text-sm text-slate-300 flex-1">
+              <li>• 1 проект</li>
+              <li>• 1 агент (PR-only режим)</li>
+              <li>• до 5 Merge Request в месяц</li>
+              <li>• интеграция только с GitLab/GitHub</li>
+            </ul>
+            <button class="mt-4 w-full rounded-full border border-slate-700 bg-slate-900/80 text-sm py-2 text-slate-100 hover:bg-slate-800 transition">
+              Попробовать бесплатно
+            </button>
+          </div>
+
+          <!-- Pro -->
+          <div class="rounded-2xl border border-indigo-500/60 bg-slate-900 p-5 flex flex-col shadow-lg shadow-indigo-500/20 relative">
+            <div class="absolute -top-2 right-4 text-[10px] px-2 py-0.5 rounded-full bg-indigo-500 text-white">
+              Популярный выбор
+            </div>
+            <div class="text-xs font-medium text-indigo-300 mb-1">Команды и стартапы</div>
+            <h3 class="text-lg font-semibold text-slate-50 mb-2">Pro</h3>
+            <div class="text-2xl font-semibold text-slate-50 mb-1">₽ / месяц</div>
+            <div class="text-xs text-slate-400 mb-4">Цена зависит от числа агентов и MR</div>
+            <ul class="space-y-1.5 text-sm text-slate-200 flex-1">
+              <li>• до нескольких репозиториев</li>
+              <li>• до 50 MR в месяц</li>
+              <li>• доступ к dev-среде (запуск тестов и команд)</li>
+              <li>• базовая интеграция с YouTrack/Jira</li>
+              <li>• приоритезированная поддержка</li>
+            </ul>
+            <button class="mt-4 w-full rounded-full bg-indigo-500 hover:bg-indigo-400 text-sm py-2 text-white transition">
+              Получить доступ к Pro
+            </button>
+          </div>
+
+          <!-- Enterprise -->
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 flex flex-col">
+            <div class="text-xs font-medium text-amber-300 mb-1">Enterprise</div>
+            <h3 class="text-lg font-semibold text-slate-50 mb-2">Custom</h3>
+            <div class="text-2xl font-semibold text-slate-50 mb-4">по запросу</div>
+            <ul class="space-y-1.5 text-sm text-slate-300 flex-1">
+              <li>• On-prem runner внутри вашей инфраструктуры</li>
+              <li>• Private LLM / BYO LLM</li>
+              <li>• SSO, отдельный контур, SLA</li>
+              <li>• Совместный аудит безопасности</li>
+              <li>• Обучение команды и кастомные агенты под стек</li>
+            </ul>
+            <button class="mt-4 w-full rounded-full border border-slate-700 bg-slate-900/80 text-sm py-2 text-slate-100 hover:bg-slate-800 transition">
+              Связаться с нами
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="border-t border-slate-800 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950 px-6 py-8 sm:px-8 sm:py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-semibold text-slate-50 tracking-tight">
+              Подключите ИИ-разработчика к своему проекту за 10 минут
+            </h2>
+            <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-xl">
+              Подключите Git, создайте первого агента и дайте ему простую задачу. Если результат понравится — масштабируйте на всю команду.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
+            <button class="flex-1 sm:flex-none px-5 py-2.5 rounded-full bg-indigo-500 hover:bg-indigo-400 text-sm font-medium text-white shadow-lg shadow-indigo-500/40 transition">
+              Начать бесплатно
+            </button>
+            <button class="flex-1 sm:flex-none px-5 py-2.5 rounded-full border border-slate-700 bg-slate-900/80 text-sm text-slate-100 hover:bg-slate-800 transition">
+              Запросить живую демо
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-xs sm:text-sm text-slate-400 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <span class="font-semibold text-slate-200">AI Dev Agent</span>
+        <span class="text-slate-500">· ИИ-сотрудник для вашей команды разработки</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <button class="hover:text-slate-200 transition">Политика конфиденциальности</button>
+        <button class="hover:text-slate-200 transition">Безопасность</button>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
